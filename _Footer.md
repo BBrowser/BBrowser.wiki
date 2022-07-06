@@ -1,0 +1,1 @@
+(c) 2022 The BBrowser Development Team and its Contributors
